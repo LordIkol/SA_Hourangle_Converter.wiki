@@ -16,5 +16,5 @@ App will tell you which way to rotate and also change sector marking and rotatio
 ![](https://i.postimg.cc/cLkKRDPr/Screenshot-20210903-163547239.jpg)
 
 # In app view hour angle more then 12
-you see the sector is much higher and the rotation is flipped now
+you see the sector is much higher and the rotation is flipped now    
 ![](https://i.postimg.cc/cLLg8q9p/Screenshot-20210903-163600782.jpg)
